@@ -1,0 +1,1285 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Hadijah Tohepaly | Aspiring Data Analyst</title>
+    <meta
+      name="description"
+      content="Portofolio Hadijah Tohepaly, mahasiswa Teknik Informatika Institut Teknologi PLN. Aspiring Data Analyst, Data Processing, Administration."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Figtree:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg: #fff;
+        --soft: #fbf4f5;
+        --blush: #f3dde1;
+        --dusty: #b9707d;
+        --dusty-d: #7a1626;
+        --bur: #5a0b17;
+        --bur-d: #3f0710;
+        --ink: #2a1c1f;
+        --mute: #6d5e62;
+        --line: #ecd9dd;
+        --r: 18px;
+      }
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 76px;
+      }
+      body {
+        font-family: "Figtree", system-ui, sans-serif;
+        color: var(--ink);
+        background: var(--bg);
+        line-height: 1.7;
+        -webkit-font-smoothing: antialiased;
+      }
+      h1,
+      h2,
+      h3 {
+        font-family: "Fraunces", Georgia, serif;
+        color: var(--bur);
+        font-weight: 600;
+        line-height: 1.15;
+        letter-spacing: -0.01em;
+      }
+      img {
+        display: block;
+        max-width: 100%;
+      }
+      a {
+        color: inherit;
+      }
+      :focus-visible {
+        outline: 2px solid var(--dusty-d);
+        outline-offset: 3px;
+      }
+      .wrap {
+        max-width: 1080px;
+        margin: 0 auto;
+        padding: 0 24px;
+      }
+      section {
+        padding: 88px 0;
+      }
+      section.alt {
+        background: var(--bur);
+      }
+      section.alt > .wrap > h2,
+      section.alt .sub {
+        color: #fff;
+      }
+      section.alt .sub {
+        opacity: 0.82;
+      }
+      h2 {
+        font-size: clamp(1.9rem, 4vw, 2.6rem);
+        margin-bottom: 8px;
+      }
+      .sub {
+        color: var(--mute);
+        max-width: 56ch;
+        margin-bottom: 40px;
+      }
+      /* nav */
+      header {
+        position: sticky;
+        top: 0;
+        z-index: 50;
+        background: rgba(255, 255, 255, 0.88);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid var(--line);
+      }
+      nav {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        height: 64px;
+      }
+      .logo {
+        font-family: "Fraunces", serif;
+        font-weight: 600;
+        color: var(--bur);
+        font-size: 1.15rem;
+        text-decoration: none;
+      }
+      nav ul {
+        display: flex;
+        gap: 26px;
+        list-style: none;
+      }
+      nav ul a {
+        text-decoration: none;
+        font-size: 0.92rem;
+        color: var(--mute);
+        transition: color 0.2s;
+      }
+      nav ul a:hover {
+        color: var(--dusty-d);
+      }
+      .burger {
+        display: none;
+        background: none;
+        border: 0;
+        font-size: 1.6rem;
+        cursor: pointer;
+        color: var(--ink);
+      }
+      /* hero */
+      .hero {
+        padding: 72px 0 96px;
+        background: #fff;
+      }
+      .hero .wrap {
+        display: grid;
+        grid-template-columns: 1.25fr 1fr;
+        gap: 56px;
+        align-items: center;
+      }
+      .hero small {
+        color: var(--dusty-d);
+        font-weight: 600;
+        font-size: 0.95rem;
+      }
+      .hero h1 {
+        font-size: clamp(2.8rem, 8vw, 5.2rem);
+        margin: 10px 0 18px;
+      }
+      .hero p.hl {
+        font-size: 1.1rem;
+        color: var(--mute);
+        margin-bottom: 30px;
+        max-width: 44ch;
+      }
+      .btns {
+        display: flex;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+      .btn {
+        display: inline-block;
+        padding: 13px 26px;
+        border-radius: 999px;
+        font-weight: 600;
+        font-size: 0.95rem;
+        text-decoration: none;
+        color: var(--bur);
+        border: 1.5px solid var(--bur);
+        transition: all 0.25s;
+      }
+      .btn.pri {
+        background: var(--bur);
+        color: #fff;
+      }
+      .btn.pri:hover {
+        background: var(--bur-d);
+        border-color: var(--bur-d);
+      }
+      .btn.sec:hover {
+        background: var(--blush);
+        border-color: var(--dusty);
+      }
+      .photo {
+        justify-self: center;
+        width: min(340px, 80vw);
+        aspect-ratio: 1;
+        border-radius: 50%;
+        padding: 10px;
+        background: var(--bur);
+        box-shadow: 0 0 0 8px var(--blush);
+      }
+      .photo img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 50%;
+        transform: scale(1.04);
+      }
+      .in {
+        animation: in 0.9s ease both;
+      }
+      .in.d2 {
+        animation-delay: 0.15s;
+      }
+      @keyframes in {
+        from {
+          opacity: 0;
+          transform: translateY(14px);
+        }
+        to {
+          opacity: 1;
+          transform: none;
+        }
+      }
+      /* about */
+      .about {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 56px;
+      }
+      .about p {
+        max-width: 60ch;
+      }
+      .facts {
+        list-style: none;
+        border-top: 1px solid var(--line);
+      }
+      .facts li {
+        display: flex;
+        justify-content: space-between;
+        gap: 16px;
+        padding: 14px 0;
+        border-bottom: 1px solid var(--line);
+      }
+      .facts span {
+        color: var(--mute);
+      }
+      .facts b {
+        font-weight: 500;
+        text-align: right;
+      }
+      /* skills */
+      .skills {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 28px;
+      }
+      .box {
+        background: #fff;
+        border: 1px solid var(--line);
+        border-radius: var(--r);
+        padding: 30px;
+      }
+      .box h3 {
+        font-size: 1.25rem;
+        margin-bottom: 18px;
+      }
+      .chips {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+      .chip {
+        padding: 8px 16px;
+        border-radius: 999px;
+        background: var(--soft);
+        border: 1px solid var(--line);
+        font-size: 0.92rem;
+      }
+      .chip em {
+        font-style: normal;
+        color: var(--bur);
+        font-size: 0.8rem;
+        margin-left: 6px;
+      }
+      /* timeline */
+      .tl {
+        position: relative;
+        display: grid;
+        gap: 28px;
+      }
+      .tl:before {
+        content: "";
+        position: absolute;
+        left: 7px;
+        top: 8px;
+        bottom: 8px;
+        width: 2px;
+        background: var(--bur);
+        opacity: 0.25;
+      }
+      .ev {
+        position: relative;
+        padding-left: 40px;
+      }
+      .ev:before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 10px;
+        width: 16px;
+        height: 16px;
+        border-radius: 50%;
+        background: #fff;
+        border: 3px solid var(--bur);
+      }
+      .card {
+        display: grid;
+        grid-template-columns: 260px 1fr;
+        background: #fff;
+        border: 1px solid var(--line);
+        border-radius: var(--r);
+        overflow: hidden;
+      }
+      .card .m {
+        padding: 26px 28px;
+      }
+      .card .role {
+        color: var(--dusty-d);
+        font-weight: 600;
+        font-size: 0.9rem;
+      }
+      .card h3 {
+        font-size: 1.3rem;
+        margin: 4px 0 10px;
+      }
+      .card p {
+        color: var(--mute);
+      }
+      .thumb,
+      .ph {
+        background: var(--blush);
+        display: grid;
+        place-items: center;
+        text-align: center;
+        color: var(--bur);
+        font-size: 0.82rem;
+        padding: 12px;
+        position: relative;
+        overflow: hidden;
+      }
+      .card .thumb {
+        min-height: 190px;
+      }
+      .thumb img {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+      .thumb.zoom {
+        cursor: zoom-in;
+      }
+      /* gallery */
+      .gal {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+        gap: 14px;
+      }
+      .g {
+        border: 0;
+        padding: 0;
+        cursor: zoom-in;
+        border-radius: 14px;
+        overflow: hidden;
+        aspect-ratio: 4/3;
+        background: var(--blush);
+        position: relative;
+      }
+      .g img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.5s;
+      }
+      .g:hover img {
+        transform: scale(1.04);
+      }
+      .g span {
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        padding: 22px 14px 10px;
+        color: #fff;
+        font-size: 0.82rem;
+        text-align: left;
+        background: linear-gradient(transparent, rgba(30, 20, 24, 0.65));
+      }
+      .ph.slot {
+        aspect-ratio: 4/3;
+        border-radius: 14px;
+        border: 1.5px dashed var(--bur);
+      }
+      h3.gt {
+        font-size: 1.3rem;
+        margin: 48px 0 16px;
+      }
+      /* certs / projects */
+      .certs {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+        gap: 20px;
+      }
+      .projs {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+        gap: 24px;
+      }
+      .cert,
+      .proj {
+        background: #fff;
+        border: 1px solid var(--line);
+        border-radius: var(--r);
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        transition:
+          transform 0.3s,
+          box-shadow 0.3s;
+      }
+      .cert:hover,
+      .proj:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 12px 28px rgba(90, 11, 23, 0.18);
+      }
+      .cert {
+        border-left: 5px solid var(--dusty);
+      }
+      .cert .cb {
+        padding: 20px 22px;
+        min-height: 132px;
+      }
+      .proj .thumb {
+        aspect-ratio: 16/10;
+      }
+      .cb {
+        padding: 18px 20px 20px;
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+      }
+      .cert h3 {
+        font-size: 1.02rem;
+        line-height: 1.35;
+      }
+      .yr {
+        color: var(--mute);
+        font-size: 0.85rem;
+        min-height: 1.4em;
+      }
+      .cert a,
+      .pl a {
+        margin-top: auto;
+        font-size: 0.88rem;
+        font-weight: 600;
+        color: var(--dusty-d);
+        text-decoration: none;
+      }
+      .cert a:hover,
+      .pl a:hover {
+        text-decoration: underline;
+      }
+      .proj h3 {
+        font-size: 1.2rem;
+        margin-bottom: 6px;
+      }
+      .proj p {
+        color: var(--mute);
+        font-size: 0.93rem;
+      }
+      .tools {
+        margin: 10px 0 14px;
+      }
+      .tools b {
+        color: var(--ink);
+        font-weight: 600;
+      }
+      .pl {
+        display: flex;
+        gap: 18px;
+        margin-top: auto;
+      }
+      .pl a {
+        margin: 0;
+      }
+      /* edu */
+      .edu {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 24px;
+      }
+      .edu .box h3 {
+        margin-bottom: 4px;
+        font-size: 1.2rem;
+      }
+      .edu p {
+        color: var(--mute);
+      }
+      /* contact */
+      .contact {
+        text-align: center;
+      }
+      .contact .sub {
+        margin-inline: auto;
+      }
+      .cl {
+        display: flex;
+        justify-content: center;
+        gap: 12px;
+        flex-wrap: wrap;
+        margin-top: 28px;
+      }
+      footer {
+        background: var(--bur-d);
+        padding: 28px 0;
+        text-align: center;
+        color: #e9ccd2;
+        font-size: 0.88rem;
+      }
+      /* lightbox */
+      .lb {
+        position: fixed;
+        inset: 0;
+        z-index: 100;
+        background: rgba(30, 20, 24, 0.9);
+        display: none;
+        place-items: center;
+        padding: 24px;
+      }
+      .lb.on {
+        display: grid;
+        animation: in 0.3s ease;
+      }
+      .lb img {
+        max-height: 86vh;
+        max-width: min(94vw, 1200px);
+        border-radius: 10px;
+        object-fit: contain;
+      }
+      .lb button {
+        position: absolute;
+        background: rgba(255, 255, 255, 0.14);
+        color: #fff;
+        border: 0;
+        width: 44px;
+        height: 44px;
+        border-radius: 50%;
+        font-size: 1.4rem;
+        cursor: pointer;
+      }
+      .lb button:hover {
+        background: rgba(255, 255, 255, 0.28);
+      }
+      .lb .x {
+        top: 18px;
+        right: 18px;
+      }
+      .lb .p {
+        left: 18px;
+        top: 50%;
+      }
+      .lb .n {
+        right: 18px;
+        top: 50%;
+      }
+      /* reveal */
+      .reveal {
+        opacity: 0;
+        transform: translateY(16px);
+        transition:
+          opacity 0.7s ease,
+          transform 0.7s ease;
+      }
+      .reveal.show {
+        opacity: 1;
+        transform: none;
+      }
+      @media (max-width: 820px) {
+        section {
+          padding: 64px 0;
+        }
+        .hero .wrap,
+        .about,
+        .skills,
+        .edu {
+          grid-template-columns: 1fr;
+          gap: 32px;
+        }
+        .hero {
+          padding-top: 40px;
+        }
+        .photo {
+          order: -1;
+          width: 220px;
+        }
+        .card {
+          grid-template-columns: 1fr;
+        }
+        .card .thumb {
+          min-height: 200px;
+        }
+        .burger {
+          display: block;
+        }
+        nav ul {
+          position: absolute;
+          top: 64px;
+          left: 0;
+          right: 0;
+          background: #fff;
+          flex-direction: column;
+          gap: 0;
+          padding: 8px 24px 16px;
+          border-bottom: 1px solid var(--line);
+          display: none;
+        }
+        nav ul.open {
+          display: flex;
+        }
+        nav ul a {
+          display: block;
+          padding: 12px 0;
+          font-size: 1rem;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        * {
+          animation: none !important;
+          transition: none !important;
+          scroll-behavior: auto !important;
+        }
+        .reveal {
+          opacity: 1;
+          transform: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="wrap">
+        <nav>
+          <a class="logo" href="#home">Hadijah Tohepaly</a>
+          <button class="burger" aria-label="Buka menu" aria-expanded="false">
+            &#9776;
+          </button>
+          <ul id="menu">
+            <li><a href="#about">Tentang</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#organisasi">Organisasi</a></li>
+            <li><a href="#sertifikat">Sertifikat</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#education">Pendidikan</a></li>
+            <li><a href="#contact">Kontak</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="wrap">
+          <div class="in">
+            <small>Informatics Engineering Student</small>
+            <h1>Hadijah Tohepaly</h1>
+            <p class="hl">
+              Aspiring Data Analyst | Data Processing | Administration
+            </p>
+            <div class="btns">
+              <a class="btn pri" href="assets/CV_Hadijah_Tohepaly.pdf" download
+                >Download CV</a
+              ><a class="btn sec" href="#contact">Contact Me</a>
+            </div>
+          </div>
+          <div class="photo in d2">
+            <img src="assets/foto_profil.jpeg" alt="Foto Hadijah Tohepaly" />
+          </div>
+        </div>
+      </section>
+
+      <section id="about">
+        <div class="wrap about">
+          <div class="reveal">
+            <h2>Tentang saya</h2>
+            <p>
+              Saya merupakan mahasiswa semester 5 Teknik Informatika di Institut
+              Teknologi PLN yang memiliki ketertarikan pada pengolahan data,
+              analisis data, dan administrasi. Saya memiliki pengalaman dalam
+              organisasi kampus, khususnya dalam dokumentasi kegiatan,
+              korespondensi, penyusunan acara, serta kerja sama tim. Saya senang
+              mempelajari hal baru dan terus mengembangkan kemampuan teknis
+              maupun interpersonal untuk mempersiapkan diri memasuki dunia
+              profesional.
+            </p>
+          </div>
+          <ul class="facts reveal">
+            <li><span>Kampus</span><b>Institut Teknologi PLN</b></li>
+            <li><span>Program studi</span><b>S1 Teknik Informatika</b></li>
+            <li><span>Semester</span><b>5 (angkatan 2024)</b></li>
+            <li>
+              <span>Minat</span><b>Data Analyst, Data Entry, Administrasi</b>
+            </li>
+            <li><span>Mencari</span><b>Magang (internship)</b></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="alt" id="skills">
+        <div class="wrap">
+          <h2 class="reveal">Skills</h2>
+          <p class="sub reveal">
+            Kemampuan yang sedang saya bangun, dengan level yang jujur sesuai
+            pengalaman saya saat ini.
+          </p>
+          <div class="skills">
+            <div class="box reveal">
+              <h3>Hard skills</h3>
+              <div class="chips">
+                <span class="chip">Microsoft Excel<em>Basic</em></span
+                ><span class="chip">Data Cleansing<em>Basic</em></span
+                ><span class="chip">Microsoft Word</span
+                ><span class="chip">Data Processing<em>Basic</em></span>
+              </div>
+            </div>
+            <div class="box reveal">
+              <h3>Soft skills</h3>
+              <div class="chips">
+                <span class="chip">Communication</span
+                ><span class="chip">Teamwork</span
+                ><span class="chip">Administration</span
+                ><span class="chip">Documentation</span
+                ><span class="chip">Time Management</span
+                ><span class="chip">Attention to Detail</span
+                ><span class="chip">Adaptability</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="organisasi">
+        <div class="wrap">
+          <h2 class="reveal">Pengalaman organisasi</h2>
+          <p class="sub reveal">
+            Kegiatan kepanitiaan dan organisasi di HIMAKA, 2025–2026.
+          </p>
+          <div class="tl">
+            <div class="ev reveal">
+              <div class="card">
+                <div class="thumb zoom" data-img="assets/g2.jpg"></div>
+                <div class="m">
+                  <span class="role">2025–2026</span>
+                  <h3>Sekretaris 2, HIMAKA Skill Up Series</h3>
+                  <p>
+                    Membuat notulensi rapat, menyusun surat undangan, dan surat
+                    peminjaman ruangan.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="ev reveal">
+              <div class="card">
+                <div class="thumb zoom" data-img="assets/kpu.jpg"></div>
+                <div class="m">
+                  <span class="role">2025–2026</span>
+                  <h3>Divisi Acara, KPU HIMAKA</h3>
+                  <p>
+                    Bertugas sebagai Master of Ceremony (MC) dan membantu
+                    menyusun rundown acara.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="ev reveal">
+              <div class="card">
+                <div class="thumb zoom" data-img="assets/funtastic.jpg"></div>
+                <div class="m">
+                  <span class="role">2025–2026</span>
+                  <h3>
+                    Divisi Pendanaan dan Kreatif (Penkraf), Funtastic HIMAKA
+                  </h3>
+                  <p>
+                    Membantu mencari sumber pendanaan dan memenuhi kebutuhan
+                    dana kegiatan ulang tahun HIMAKA.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="ev reveal">
+              <div class="card">
+                <div class="thumb zoom" data-img="assets/g3.jpg"></div>
+                <div class="m">
+                  <span class="role">2025–2026</span>
+                  <h3>
+                    Divisi Pendanaan dan Kreatif (Penkraf), Magang Pelita #11
+                  </h3>
+                  <p>
+                    Membantu mencari sumber pendanaan dan berkoordinasi dengan
+                    tim untuk memenuhi kebutuhan dana kegiatan.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <h3 class="gt reveal">Galeri dokumentasi</h3>
+          <!-- Untuk menambah foto: salin satu baris <button class="g"...> lalu ganti src dan keterangan. Slot kosong (.slot) boleh dihapus/diganti. -->
+          <div class="gal reveal" id="gallery">
+            <button class="g" data-full="assets/kpu.jpg">
+              <img
+                src="assets/kpu.jpg"
+                alt="Foto bersama panitia KPU HIMAKA"
+                loading="lazy"
+              /><span>KPU HIMAKA</span>
+            </button>
+            <button class="g" data-full="assets/g3.jpg">
+              <img
+                src="assets/g3.jpg"
+                alt="Foto bersama kegiatan organisasi"
+                loading="lazy"
+              /><span>Kegiatan organisasi</span>
+            </button>
+            <button class="g" data-full="assets/g2.jpg">
+              <img
+                src="assets/g2.jpg"
+                alt="Foto bersama tim"
+                loading="lazy"
+              /><span>Kegiatan organisasi</span>
+            </button>
+            <button class="g" data-full="assets/proj.jpg">
+              <img
+                src="assets/proj.jpg"
+                alt="Foto kegiatan bersama tim"
+                loading="lazy"
+              /><span>Kegiatan bersama tim</span>
+            </button>
+            <button class="g" data-full="assets/funtastic.jpg">
+              <img
+                src="assets/funtastic.jpg"
+                alt="Poster crew Funtastic HIMAKA"
+                loading="lazy"
+              /><span>Funtastic HIMAKA, Crew</span>
+            </button>
+            <button class="g" data-full="assets/foto_rapat.jpeg">
+              <img
+                src="assets/foto_rapat.jpeg"
+                alt="Dokumentasi rapat"
+                loading="lazy"
+              /><span>Kegiatan</span>
+            </button>
+            <button class="g" data-full="assets/penkraffuntastic.jpg.jpeg">
+              <img
+                src="assets/penkraffuntastic.jpg.jpeg"
+                alt="Foto panitia Penkraf Funtastic"
+                loading="lazy"
+              /><span>Panitia Penkraf</span>
+            </button>
+            <button class="g" data-full="assets/rapat_himda.jpeg">
+              <img
+                src="assets/rapat_himda.jpeg"
+                alt="Dokumentasi rapat Himda"
+                loading="lazy"
+              /><span>Dokumentasi Rapat Himda</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="alt" id="sertifikat">
+        <div class="wrap">
+          <h2 class="reveal">Sertifikat &amp; pelatihan</h2>
+          <p class="sub reveal">
+            Klik “Lihat sertifikat” untuk membuka berkas aslinya.
+          </p>
+          <div class="certs">
+            <article class="cert reveal">
+              <div class="cb">
+                <h3>Microsoft Office Specialist (Word)</h3>
+                <p class="yr">2025</p>
+                <a
+                  href="https://drive.google.com/file/d/165G8pGEsbAVezy8sttHzYOCSMX6NJvGJ/view"
+                  target="_blank"
+                  rel="noopener"
+                  >Lihat sertifikat</a
+                >
+              </div>
+            </article>
+            <article class="cert reveal">
+              <div class="cb">
+                <h3>Basic English Education Standardization (BEES)</h3>
+                <p class="yr">2025</p>
+                <a
+                  href="https://drive.google.com/file/d/1igEYPBb6h_hcVc2ghvfXl0LMzmNn2jac/view"
+                  target="_blank"
+                  rel="noopener"
+                  >Lihat sertifikat</a
+                >
+              </div>
+            </article>
+            <article class="cert reveal">
+              <div class="cb">
+                <h3>Data Cleansing, Sort & Filter in Microsoft Excel</h3>
+                <p class="yr">2026</p>
+                <a
+                  href="https://drive.google.com/file/d/1X6jewmW58RbFuHRd5YiCJWpHDeR9iImf/view"
+                  target="_blank"
+                  rel="noopener"
+                  >Lihat sertifikat</a
+                >
+              </div>
+            </article>
+            <article class="cert reveal">
+              <div class="cb">
+                <h3>AI & Machine Learning</h3>
+                <p class="yr"></p>
+              </div>
+            </article>
+            <article class="cert reveal">
+              <div class="cb">
+                <h3>Membangun Web & Portofolio</h3>
+                <p class="yr"></p>
+              </div>
+            </article>
+            <article class="cert reveal">
+              <div class="cb">
+                <h3>HIMAKA Skill Up Series</h3>
+                <p class="yr"></p>
+                <a
+                  href="https://drive.google.com/file/d/1uygvXBzsyUHDH0TY1YjN5cBZ6NEFHEEI/view"
+                  target="_blank"
+                  rel="noopener"
+                  >Lihat sertifikat</a
+                >
+              </div>
+            </article>
+            <article class="cert reveal">
+              <div class="cb">
+                <h3>Funtastic HIMAKA</h3>
+                <p class="yr"></p>
+                <a
+                  href="https://drive.google.com/file/d/1AIoU7zTZ9vnWXoBQ1tAUyKuBTsNEd6kt/view"
+                  target="_blank"
+                  rel="noopener"
+                  >Lihat sertifikat</a
+                >
+              </div>
+            </article>
+            <article class="cert reveal">
+              <div class="cb">
+                <h3>Latihan Dasar Kepemimpinan Mahasiswa (LDKM)</h3>
+                <p class="yr">2025</p>
+                <a
+                  href="https://drive.google.com/file/d/1bRhgVJsYu_S9b6NHWCf_AnbEz7f8CP3v/view"
+                  target="_blank"
+                  rel="noopener"
+                  >Lihat sertifikat</a
+                >
+              </div>
+            </article>
+            <article class="cert reveal">
+              <div class="cb">
+                <h3>Magang PELITA #11</h3>
+                <p class="yr"></p>
+                <a
+                  href="https://drive.google.com/file/d/1FbdbdP4kE44MWBqtKGyj3sc-kodZqjG3/view"
+                  target="_blank"
+                  rel="noopener"
+                  >Lihat sertifikat</a
+                >
+              </div>
+            </article>
+            <article class="cert reveal">
+              <div class="cb">
+                <h3>Expo Tech Ecorsion</h3>
+                <p class="yr"></p>
+                <a
+                  href="https://drive.google.com/file/d/1whKzhPzd0Eyi62ckSTcFd9FNCQufW6o_/view"
+                  target="_blank"
+                  rel="noopener"
+                  >Lihat sertifikat</a
+                >
+              </div>
+            </article>
+            <article class="cert reveal">
+              <div class="cb">
+                <h3>
+                  Seminar Nasional Himpunan Mahasiswa Teknik Informatika ITPLN
+                </h3>
+                <p class="yr"></p>
+                <a
+                  href="https://drive.google.com/file/d/1bbjhXCp7k5iQmLDXqQ0mMaYP-zw5tZf0/view"
+                  target="_blank"
+                  rel="noopener"
+                  >Lihat sertifikat</a
+                >
+              </div>
+            </article>
+            <article class="cert reveal">
+              <div class="cb">
+                <h3>Webinar Embedded System & Computer Network Laboratory</h3>
+                <p class="yr"></p>
+                <a
+                  href="https://drive.google.com/file/d/1XgWefp1wHbKf6UW8DvcP8TN9pqAoE-4l/view"
+                  target="_blank"
+                  rel="noopener"
+                  >Lihat sertifikat</a
+                >
+              </div>
+            </article>
+            <article class="cert reveal">
+              <div class="cb">
+                <h3>Workshop Software Architecture & Quality Laboratory</h3>
+                <p class="yr"></p>
+                <a
+                  href="https://drive.google.com/file/d/1cJqkOjHjHVfhPzgog1DvBKF_xhuYsZnt/view"
+                  target="_blank"
+                  rel="noopener"
+                  >Lihat sertifikat</a
+                >
+              </div>
+            </article>
+            <article class="cert reveal">
+              <div class="cb">
+                <h3>Workshop Bahasa Singkong</h3>
+                <p class="yr"></p>
+                <a
+                  href="https://drive.google.com/file/d/1PcjbtwfyMkcAXAsu7xHincuKhhZw-bvv/view"
+                  target="_blank"
+                  rel="noopener"
+                  >Lihat sertifikat</a
+                >
+              </div>
+            </article>
+            <article class="cert reveal">
+              <div class="cb">
+                <h3>Workshop Bootstrap</h3>
+                <p class="yr"></p>
+                <a
+                  href="https://drive.google.com/file/d/1aKiK_YQHzyrGoSK3j5tWBFZ5Lbs6Nlxa/view"
+                  target="_blank"
+                  rel="noopener"
+                  >Lihat sertifikat</a
+                >
+              </div>
+            </article>
+            <article class="cert reveal">
+              <div class="cb">
+                <h3>Webinar EduPartner tampil.id</h3>
+                <p class="yr"></p>
+                <a
+                  href="https://drive.google.com/file/d/1pGfDBypo_Qk73RHJ66U-UXiXC4QB2ZMi/view"
+                  target="_blank"
+                  rel="noopener"
+                  >Lihat sertifikat</a
+                >
+              </div>
+            </article>
+            <article class="cert reveal">
+              <div class="cb">
+                <h3>International Guest Lecture</h3>
+                <p class="yr"></p>
+                <a
+                  href="https://drive.google.com/file/d/19Ippv-V5qZc0xYncUVss7Czl5r2HOA5Q/view"
+                  target="_blank"
+                  rel="noopener"
+                  >Lihat sertifikat</a
+                >
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects">
+        <div class="wrap">
+          <h2 class="reveal">Projects</h2>
+          <p class="sub reveal">
+            Project akademik dan pribadi. Kartu di bawah adalah template: ganti
+            teks, isi data-img dengan path screenshot, dan masukkan link GitHub
+            atau demo.
+          </p>
+          <!-- Contoh: <div class="thumb" data-img="assets/project1.png"> ; salin satu <article class="proj"> untuk menambah project -->
+          <div class="projs">
+            <article class="proj reveal">
+              <div class="thumb" data-img="assets/projectsimulasiPLTG.jpeg">
+                <span>Memuat foto project...</span>
+              </div>
+              <div class="cb">
+                <h3>Simulasi PLTG</h3>
+                <p>
+                  Project Simulasi PLTG (Pembangkit Listrik Tenaga Gas)
+                  merupakan aplikasi berbasis web yang mensimulasikan proses
+                  kerja pembangkit listrik tenaga gas. Aplikasi ini menampilkan
+                  pemantauan parameter seperti tekanan gas, suhu turbin, RPM,
+                  daya generator, dan tegangan keluaran, serta dilengkapi
+                  kontrol operator, visualisasi proses, status sistem, grafik
+                  daya, dan histori alarm secara interaktif.
+                </p>
+                <p class="tools"><b>Tools:</b> isi tools yang dipakai</p>
+                <div class="pl">
+                  <a
+                    href="https://hadijah16072006.github.io/Simulasi-PLTG/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >GitHub</a
+                  >
+                </div>
+              </div>
+            </article>
+            <article class="proj reveal">
+              <div class="thumb" data-img="assets/projectSnapbox.jpeg"
+                <span>Screenshot project 2</span>
+              </div>
+              <div class="cb">
+                <h3>SnapBox</h3>
+                <p>
+                  SnapBox merupakan aplikasi photobooth berbasis Android yang dikembangkan menggunakan Flutter dan bahasa pemrograman Dart. Aplikasi ini dirancang untuk memungkinkan pengguna mengambil foto, membuat photo strip, mengedit hasil foto, serta menyimpan dan membagikan kenangan secara praktis. SnapBox memiliki tampilan antarmuka dengan konsep pastel pink yang sederhana, menarik, dan mudah digunakan.
+                </p>
+                <p class="tools"><b>Tools:</b> isi tools yang dipakai</p>
+                <div class="pl">
+                  <a href="https://youtube.com/shorts/emLMURVRbIE?si=z-LSOsUEMladd2wz" target="_blank" rel="noopener">Youtube</a
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="alt" id="education">
+        <div class="wrap">
+          <h2 class="reveal">Pendidikan</h2>
+          <div class="edu">
+            <div class="box reveal">
+              <h3>Institut Teknologi PLN</h3>
+              <p>S1 Teknik Informatika</p>
+              <p>2024–Sekarang</p>
+            </div>
+            <div class="box reveal">
+              <h3>SMA Negeri 15 Maluku Tengah</h3>
+              <p>Jurusan IPA</p>
+              <p>2021–2024</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <div class="wrap reveal">
+          <h2>Mari terhubung</h2>
+          <p class="sub">
+            Saya sedang mencari kesempatan magang di bidang data dan
+            administrasi. Silakan hubungi saya.
+          </p>
+          <p>
+            <a href="mailto:hadijahtohepaly16@gmail.com"
+              >hadijahtohepaly16@gmail.com</a
+            >
+          </p>
+          <div class="cl">
+            <a class="btn pri" href="mailto:hadijahtohepaly16@gmail.com"
+              >Kirim email</a
+            >
+            <!-- GANTI # dengan link LinkedIn dan GitHub kamu -->
+            <a class="btn sec" href="https://www.linkedin.com/in/hadijah-tohepaly-878759454?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener"
+              >LinkedIn</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        &copy; 2026 Hadijah Tohepaly. Informatics Engineering, Institut
+        Teknologi PLN.
+      </div>
+    </footer>
+
+    <div
+      class="lb"
+      id="lb"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Pratinjau foto"
+    >
+      <button class="x" aria-label="Tutup">&times;</button
+      ><button class="p" aria-label="Sebelumnya">&#8249;</button
+      ><img alt="" /><button class="n" aria-label="Berikutnya">&#8250;</button>
+    </div>
+
+    <script>
+      // menu mobile
+      const burger = document.querySelector(".burger"),
+        menu = document.getElementById("menu");
+      burger.onclick = () => {
+        const o = menu.classList.toggle("open");
+        burger.setAttribute("aria-expanded", o);
+      };
+      menu.querySelectorAll("a").forEach(
+        (a) =>
+          (a.onclick = () => {
+            menu.classList.remove("open");
+            burger.setAttribute("aria-expanded", false);
+          }),
+      );
+      // isi thumbnail project dari data-img
+      document.querySelectorAll(".thumb[data-img]").forEach((t) => {
+        const s = t.dataset.img;
+        if (!s) return;
+        const i = new Image();
+        i.src = encodeURI(s);
+        i.alt = "";
+        i.onload = () => {
+          t.innerHTML = "";
+          t.appendChild(i);
+          t.classList.add("zoom");
+          t.dataset.full = i.src;
+        };
+      });
+      // lightbox
+      const lb = document.getElementById("lb"),
+        lbi = lb.querySelector("img");
+      let list = [],
+        idx = 0;
+      const collect = () =>
+        [...document.querySelectorAll("[data-full]")].map(
+          (e) => e.dataset.full,
+        );
+      const show = () => {
+        lbi.src = list[idx];
+      };
+      const open = (s) => {
+        list = collect();
+        idx = Math.max(0, list.indexOf(s));
+        show();
+        lb.classList.add("on");
+        lb.querySelector(".x").focus();
+      };
+      const close = () => lb.classList.remove("on");
+      const step = (d) => {
+        idx = (idx + d + list.length) % list.length;
+        show();
+      };
+      document.addEventListener("click", (e) => {
+        const t = e.target.closest("[data-full]");
+        if (t) open(t.dataset.full);
+      });
+      lb.querySelector(".x").onclick = close;
+      lb.querySelector(".p").onclick = () => step(-1);
+      lb.querySelector(".n").onclick = () => step(1);
+      lb.onclick = (e) => {
+        if (e.target === lb) close();
+      };
+      document.addEventListener("keydown", (e) => {
+        if (!lb.classList.contains("on")) return;
+        if (e.key === "Escape") close();
+        if (e.key === "ArrowLeft") step(-1);
+        if (e.key === "ArrowRight") step(1);
+      });
+      // reveal saat scroll
+      const io = new IntersectionObserver(
+        (es) =>
+          es.forEach((x) => {
+            if (x.isIntersecting) {
+              x.target.classList.add("show");
+              io.unobserve(x.target);
+            }
+          }),
+        { threshold: 0.12 },
+      );
+      document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
+    </script>
+  </body>
+</html>
